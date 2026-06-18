@@ -15,9 +15,8 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-const title = "Grace Rasaily — Software Engineer";
-const description =
-  "Full-stack developer building enterprise management systems, ERPs, and real-time platforms. Moving from JavaScript/TypeScript into Rust and systems programming.";
+const title = `${profile.name} — Software Engineer`;
+const description = profile.pitch;
 
 export const metadata: Metadata = {
   metadataBase: new URL(profile.siteUrl),
