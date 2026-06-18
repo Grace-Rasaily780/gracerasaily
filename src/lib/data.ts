@@ -4,7 +4,7 @@ export const profile = {
   location: "Patan, Lalitpur, Nepal",
   siteUrl: "https://gracerasaily.vercel.app",
   pitch:
-    "Full-stack developer building informatinn management systems, business tech solutions and platforms. Currently digging into Rust and systems programming.",
+    "Full-stack developer building information management systems, business tech solutions and platforms. Currently digging into Rust and systems programming.",
   bio: "I build software that solves real business problems — inventory systems, ERPs, event platforms, real-time tools. JavaScript and TypeScript are home base; lately I'm moving toward Rust, async runtimes, and the lower-level parts of how systems actually work. I'd rather understand the foundation than ship a shortcut.",
   email: "rasailygrace56@gmail.com",
   phone: "+977 9813623491",
